@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="..." crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <link rel="shortcut icon" href="imgs/html.icon.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>LightForm - Login</title>
+</head>
+<body>
+    <main id="container">
+        <form action="" id="login_form">
+           <div id="form_header">
+                <h1>Login</h1>
+                <i id="mode_icon" class="fa-solid fa-moon"></i>
+            </div>
+             
+            <div id="social_media">
+                <a href="#">
+                    <img src="imgs/logo-facebook.png" alt="Facebook Logo">
+                </a>
+
+                <a href="#">
+                <img src="imgs/logo-google.png" alt="Google Logo">
+                </a>
+
+                <a href="#">
+                    <img src="imgs/logo-github.png" alt="Github Logo">
+                </a>
+            </div>
+
+            <div id="inputs">
+                <div class="input-box">
+                    <label for="Nome">
+                        Nome
+                        <div class="input-field">
+                            <i class="fa-utility-fill fa-semibold fa-user"></i>
+                            <input type="text" id="nome" name="nome">
+                        </div>
+                    </label>
+                </div> 
+
+
+                 <div class="input-box">
+                    <label for="Email">
+                        E-mail
+                        <div class="input-field">
+                            <i class="fa-thumbprint fa-light fa-envelope"></i>
+                            <input type="email" id="email" name="email">
+                        </div>
+                    </label>
+                </div> 
+                
+               <div class="input-box">
+                    <label for="">
+                        Senha
+                        <div class="input-field">
+                            <i class="fa-thumbprint fa-light fa-key"></i>
+                            <input type="password" id="password" name="password">
+                        </div>
+                    </label>
+
+                    <div id="forgot_password">
+                        <a href="#">
+                            Esqueceu a senha?
+                        </a>
+                    </div>
+                </div>  
+            </div>
+
+            <button type="submit" id="login_button">
+                Login
+            </button>
+        </form>
+    </main>
+
+      <div id="customOverlay" class="overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="xmark">✖</span>
+        <div>
+          <h3 class="title">Erro</h3>
+          <p class="subtitle">Por favor verifique os campos</p>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        Mensagem...
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn" id="modalOk">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
